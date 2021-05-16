@@ -1,5 +1,5 @@
 # Project description
-Create a methane capture chamber shit
+LACHIE
 
 # KPIs
 1. Able to measure methane within sufficient accuracy
