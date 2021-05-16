@@ -1,2 +1,2 @@
 We are scuffed
-![HMMMMM](https://i.imgur.com/ToNWUSe.png)
+![HMMMMM](https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/Hmmmmmmm.PNG)
