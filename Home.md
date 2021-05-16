@@ -1,5 +1,5 @@
 # Project description
-LACHIE BRYAN
+LACHIE ~~BRYAN~~
 
 # KPIs
 1. Able to measure methane within sufficient accuracy
