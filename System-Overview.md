@@ -1,4 +1,4 @@
 # System Overview
 
-Hardware diagram - Brendon
+Hardware diagram - Brendon  
 Top-level flowchart - Bryan
