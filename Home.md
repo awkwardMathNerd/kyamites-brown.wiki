@@ -5,11 +5,3 @@
 3. KPI 3
 4. KPI 4
 5. KPI 5
-
-# System Overview
-
-# Sensor integration
-
-# Wireless network topology
-
-# Algorithms used
