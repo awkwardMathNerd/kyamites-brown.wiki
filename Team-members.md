@@ -13,4 +13,4 @@ Crickit interface
 **ROLE PARAGRAPH GOES HERE**
 
 # Team photo
-![Hmmmmmmmmmmmmm](https://i.imgur.com/1Ts9pTA.png)
+![Team photo](https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/kyamites-brown.PNG)
