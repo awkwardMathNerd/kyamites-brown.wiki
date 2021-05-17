@@ -6,7 +6,7 @@
 ## Hardware block diagram  
 
 ## Top-level flowchart (Mote)  
-<img src="https://raw.githubusercontent.com/awkwardMathNerd/kyamites-brown/photos/top-level-flowchart-device.png" alt="drawing" width="15%"/>
+<img src="https://raw.githubusercontent.com/awkwardMathNerd/kyamites-brown/photos/top-level-flowchart-device.png" alt="drawing" width="25%"/>
 
 ## Top-level flowchart (PC)  
 <img src="https://raw.githubusercontent.com/awkwardMathNerd/kyamites-brown/photos/top-level-flowchart-base.png" alt="drawing" width="30%"/>
