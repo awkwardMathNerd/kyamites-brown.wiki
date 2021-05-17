@@ -1,2 +1,2 @@
 # Utilized Algorithms
-BT MESH - Isaac
+No algorithms utilized in this project.
