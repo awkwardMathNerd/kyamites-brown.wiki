@@ -4,6 +4,7 @@
 <img src="https://raw.githubusercontent.com/awkwardMathNerd/kyamites-brown/photos/beans_top_level_block_diagram.png" alt="drawing" width="50%"/>
 
 ## Hardware block diagram  
+<img src="https://raw.githubusercontent.com/awkwardMathNerd/kyamites-brown/photos/hardware-block-diagram.png" alt="drawing" width="40%"/>
 
 ## Top-level flowchart (Mote)  
 <img src="https://raw.githubusercontent.com/awkwardMathNerd/kyamites-brown/photos/top-level-flowchart-device.png" alt="drawing" width="25%"/>
