@@ -8,5 +8,5 @@
 * 2 Ah LiPo battery [ordered waiting for delivery]
 * 1 W solar panel (80X100) [ordered waiting for delivery]
 * Solar LiPo charger (DFR0264) [ordered waiting for delivery]
-* 5V step-up regulator (still deciding)
+* 5V step-up regulator (Pololu S7V8F5) [ordered waiting for delivery]
 * TPL5110 low power timer
