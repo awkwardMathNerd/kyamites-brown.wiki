@@ -8,7 +8,6 @@ Communications
 Isaac is the design and implementer for the Bluetooth Low Energy (BLE) mesh communications protocol used by the capture chamber particle argon, relay boards and the base station unit (BSU). Once task is completed, will assist any other team mates with programming tasks.
 ## Lachlan Smith (Heinz Bean)
 Crickit interface
-**ROLE PARAGRAPH GOES HERE**
-
+Lachlan will design firmware to interface the particle argon with the Adafruit CRICKIT board over I2C protocol. This will involve when to power servos to open and close valves and measure analogue methane voltages. Once finished, will look to support teammates in their roles.
 # Team photo
 ![Team photo](https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/kyamites-brown.PNG)
