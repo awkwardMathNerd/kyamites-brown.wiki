@@ -9,4 +9,4 @@
 <img src="https://raw.githubusercontent.com/awkwardMathNerd/kyamites-brown/photos/top-level-flowchart-device.png" alt="drawing" width="15%"/>
 
 ## Top-level flowchart (PC)  
-<img src="https://raw.githubusercontent.com/awkwardMathNerd/kyamites-brown/photos/top-level-flowchart-base.png" alt="drawing" width="20%"/>
+<img src="https://raw.githubusercontent.com/awkwardMathNerd/kyamites-brown/photos/top-level-flowchart-base.png" alt="drawing" width="30%"/>
