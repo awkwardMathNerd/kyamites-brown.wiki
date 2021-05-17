@@ -6,7 +6,7 @@ Base code + dashboard
 **ROLE PARAGRAPH GOES HERE**
 ## Isaac Graham (Baked Bean)
 Communications
-**ROLE PARAGRAPH GOES HERE**
+Isaac is the design and implementer for the Bluetooth Low Energy (BLE) mesh communications protocol used by the capture chamber particle argon, relay boards and the base station unit (BSU). Once task is completed, will assist any other team mates with programming tasks.
 ## Lachlan Smith (Heinz Bean)
 Crickit interface
 **ROLE PARAGRAPH GOES HERE**
