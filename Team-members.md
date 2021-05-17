@@ -2,8 +2,7 @@
 ## Brendon Duncan (String Bean)
 Brendon is the hardware designer and constructor, he will be responsible for building and installing the electrical and mechanical elements of the device, including pumps, valves and power. Once this task is completed he will assist the other team members with programming tasks.
 ## Bryan Herrington (Tin Bean)
-Base code + dashboard
-**ROLE PARAGRAPH GOES HERE**
+Bryan is to design an implement the internet connected host system and code allowing the BSU to interface with it, and design and send/recieve data from an online dashboard which displays sensor data. Once finished he will any other programming or testing tasks.
 ## Isaac Graham (Baked Bean)
 Communications
 Isaac is the design and implementer for the Bluetooth Low Energy (BLE) mesh communications protocol used by the capture chamber particle argon, relay boards and the base station unit (BSU). Once task is completed, will assist any other team mates with programming tasks.
