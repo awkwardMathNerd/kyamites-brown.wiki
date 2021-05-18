@@ -12,3 +12,7 @@
 17/05/2021:
 * Created wires and connections between all subsystems
 <img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/everything_connected.jpg" alt="drawing" width="40%"/>
+
+18/05/2021:
+* Received solar power components (KPI 4), and tested charging in the sun [red LED on charging board]
+<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/solar_panel.jpeg" alt="drawing" width="40%"/>
