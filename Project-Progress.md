@@ -19,3 +19,6 @@
 
 18/05/2021:
 * Begun an Adafruit CRICKIT driver to control the onboard Atmel SAMD21 over I2C TWI. Explored BLE Mesh libraries to start a methane sensor server and sensor relay clients to pass data over the network
+
+20/05/2021
+* Finished Adafruit CRICKIT driver and started to add application functionality. 
