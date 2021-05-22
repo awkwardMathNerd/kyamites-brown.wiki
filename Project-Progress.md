@@ -22,3 +22,8 @@
 
 20/05/2021
 * Finished Adafruit CRICKIT driver and started to add application functionality. 
+
+21/05/2021
+* Begun construction for device housing 
+<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/roof_solarHole.jpg" alt="drawing" width="40%"/>
+<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/base_antenna.jpg" alt="drawing" width="40%"/>
