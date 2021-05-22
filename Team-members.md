@@ -5,7 +5,7 @@ Brendon is the hardware designer and constructor, he will be responsible for bui
 Bryan is to design an implement the internet connected host system and code allowing the BSU to interface with it, and design and send/recieve data from an online dashboard which displays sensor data. Once finished he will any other programming or testing tasks.
 ## Isaac Graham (Baked Bean)
 Communications
-Isaac is the design and implementer for the Bluetooth Low Energy (BLE) mesh communications protocol used by the capture chamber particle argon, relay boards and the base station unit (BSU). Once task is completed, will assist any other team mates with programming tasks.
+Isaac is the designer for the MQTT and protocol buffer systems utilized by the Particle Argon to communicate with the Tago dashboard. Isaac is also to manage the GitHub wiki. Once MQTT and protocol buffer systems are complete, he will assist in any other programming tasks.
 ## Lachlan Smith (Heinz Bean)
 Crickit interface
 Lachlan will design firmware to interface the particle argon with the Adafruit CRICKIT board over I2C protocol. This will involve when to power servos to open and close valves and measure analogue methane voltages. Once finished, will look to support teammates in their roles.
