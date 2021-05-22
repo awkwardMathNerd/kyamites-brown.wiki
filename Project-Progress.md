@@ -40,7 +40,7 @@
 * Finished the solar panel and battery installation on the lid
 <img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/roof_battery.jpg" alt="drawing" width="40%"/>
 
-* Finished construction of the device housing
+* Finished construction of the device housing including all required piping for valve and air pump functionality
 <img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/base_done.jpg" alt="drawing" width="40%"/>
 
-* Particle Argon tested for sending and receiving data via pinging the WiFi connected device from another computer. Test was successful
+* Particle Argon tested for sending and receiving data via pinging the Argon over WiFi from a separate computer. Test was successful
