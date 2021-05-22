@@ -33,5 +33,8 @@
 <img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/base_allParts.jpg" alt="drawing" width="40%"/>
 
 22/05/2021
+* Finished the solar panel and battery installation on the lid
+<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/roof_battery.jpg" alt="drawing" width="40%"/>
+
 * Finished construction of the device housing
 <img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/base_done.jpg" alt="drawing" width="40%"/>
