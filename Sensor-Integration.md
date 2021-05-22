@@ -8,10 +8,6 @@ The Vout pin data represents the methane concentration within the capture chambe
 
 The Vref pin is a manufacturer preset pin with the voltage level for unsafe methane concentrations.
 
-The Vout and Vref pins will be compared, activating an alarm if Vout matches or exceeds the reference pin voltage.
+The Vout and Vref pins will be compared, activating an alarm if Vout matches or exceeds the reference pin voltage. Once the alarm activates the capture chamber will vent and refill.
 
-All comparator and voltage reading operations will be performed by the Particle Argon using the I2C interface with the CRICKET shield.
-
- 
-
-The AHU periodically calculates the concentration of methane in ppm and sends the data to the base node via the BLE mesh. The data is is uploaded to the online dashboard by the network connected host system where remote users can monitor the methane level and view its history on a line graph. Once we are put into contact with the project collaborators any additional metrics can be added to the dashboard eg. the maximum methane level for each day.
+All comparator and voltage reading operations will be performed by the Particle Argon using the I2C interface on the CRICKET shield. The voltage data is to be read from the Vout pin and converted into the concentration, this data is sent to the dashboard. The dashboard will display the calibration values, the concentration relative to the time between measurements and the capture chamber area and the rate of methane collection. 
