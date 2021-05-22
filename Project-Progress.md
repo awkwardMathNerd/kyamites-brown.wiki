@@ -44,3 +44,4 @@
 <img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/base_done.jpg" alt="drawing" width="40%"/>
 
 * Particle Argon tested for sending and receiving data via pinging the Argon over WiFi from a separate computer. Test was successful
+* MQTT functionality is now fully functional, capable of communicating with dashboard and dashboard is capable of decoding the protocol buffer encoded message from the Particle Argon 
