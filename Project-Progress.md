@@ -20,6 +20,10 @@
 18/05/2021:
 * Begun an Adafruit CRICKIT driver to control the onboard Atmel SAMD21 over I2C TWI. Explored BLE Mesh libraries to start a methane sensor server and sensor relay clients to pass data over the network
 
+19/05/2021
+* Begun testing for WiFi capabilities on the Particle Argon, had to install the firmware for the ESP32
+* Tested Zephyr WiFi shell with attached antenna and performed scan for networks, was successful
+
 20/05/2021
 * Finished Adafruit CRICKIT driver and started to add application functionality 
 
@@ -38,3 +42,5 @@
 
 * Finished construction of the device housing
 <img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/base_done.jpg" alt="drawing" width="40%"/>
+
+* Particle Argon tested for sending and receiving data via pinging the WiFi connected device from another computer. Test was successful
