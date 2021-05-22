@@ -21,9 +21,16 @@
 * Begun an Adafruit CRICKIT driver to control the onboard Atmel SAMD21 over I2C TWI. Explored BLE Mesh libraries to start a methane sensor server and sensor relay clients to pass data over the network
 
 20/05/2021
-* Finished Adafruit CRICKIT driver and started to add application functionality. 
+* Finished Adafruit CRICKIT driver and started to add application functionality 
 
 21/05/2021
 * Begun construction for device housing 
 <img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/roof_solarHole.jpg" alt="drawing" width="40%"/>
 <img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/base_antenna.jpg" alt="drawing" width="40%"/>
+* Completed installation of all major components in the base part of the housing
+<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/base_mostlyInstalled.jpg" alt="drawing" width="40%"/>
+<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/base_allParts.jpg" alt="drawing" width="40%"/>
+
+22/05/2021
+* Finished construction of the device housing
+<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/base_done.jpg" alt="drawing" width="40%"/>
