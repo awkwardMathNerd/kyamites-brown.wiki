@@ -3,4 +3,4 @@ WiFi is the selected wireless topology for this project. The WiFi enabled Partic
 
 To decode the protocol buffers, Tago's packet decoding feature has been provided a specific file for protocol buffer decoding to read the correct sensor concentration.
 
-All network protocols are handled by Zephyr and MQTT.
+All network protocols are handled by MQTT.
