@@ -10,4 +10,4 @@ The Vref pin is a manufacturer preset pin with the voltage level for unsafe meth
 
 The Vout and Vref pins will be compared, activating an alarm if Vout matches or exceeds the reference pin voltage. Once the alarm activates the capture chamber will vent and refill.
 
-All comparator and voltage reading operations will be performed by the Particle Argon using the I2C interface on the CRICKET shield. The voltage data is to be read from the Vout pin and converted into the concentration, this data is sent to the dashboard. The dashboard will display the calibration values, the concentration relative to the time between measurements and the capture chamber area and the rate of methane collection. 
+All comparator and voltage reading operations will be performed by the Particle Argon using the I2C interface on the CRICKIT shield. The voltage data is to be read from the Vout pin and converted into the concentration, this data is sent to the dashboard. The dashboard will display the calibration values, the concentration relative to the time between measurements and the capture chamber area and the rate of methane collection. 
