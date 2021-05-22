@@ -1,6 +1,4 @@
 # Wireless Network Topology
-Wireless network topology utilized is the BLE mesh. It is to be employed across the BSU, relay nodes and capture chamber particle argon. There is a central relay node that will provision any nearby unprovisioned nodes, this will allow us to establish a network between the capture chamber and the BSU.
+WiFi is the selected wireless topology for this project. The WiFi enabled Particle Argon is to be used with a whip antenna to connect to the University of Queensland infrastructure WiFi. The methane sensor concentration data is then encoded using protocol buffers and uploaded to Tago via MQTT.
 
-The protocol system to be used in addition to the BLE mesh is a simple ACK return after received data.
-
-![image](https://user-images.githubusercontent.com/82865705/118496911-ec5d8b00-b767-11eb-8f30-69fb96ce7c8c.png)
+To decode the protocol buffers, Tago's packet decoding feature has been provided a specific file for protocol buffer decoding to read the correct sensor concentration.
