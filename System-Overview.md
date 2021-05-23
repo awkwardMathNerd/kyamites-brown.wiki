@@ -8,5 +8,3 @@
 
 ## Top-level flowchart (Mote)  
 <img src="https://raw.githubusercontent.com/awkwardMathNerd/kyamites-brown/photos/beans_mote_flowchart(3).png" alt="drawing" width="70%"/>
-
-https://raw.githubusercontent.com/awkwardMathNerd/kyamites-brown/photos/beans_system_overview(2).png
