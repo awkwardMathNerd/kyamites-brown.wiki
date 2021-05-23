@@ -1,0 +1,1 @@
+A dedicated formula was used to calculate the methane concentration using the sensor readings.
