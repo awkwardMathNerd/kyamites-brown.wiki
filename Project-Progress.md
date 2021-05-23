@@ -47,5 +47,6 @@
 * MQTT functionality is now fully functional, capable of communicating with dashboard and dashboard is capable of decoding the protocol buffer encoded message from the Particle Argon 
 
 23/5/2021
-* Implemented interfacing between argon and CRICKIT using the seesaw i2c protocol
+* Implemented interfacing between argon and CRICKIT using the seesaw I2C protocol
 * Pump and valve can be controlled by the argon
+* MQTT and WiFi combined into proper myoslib library files for further testing
