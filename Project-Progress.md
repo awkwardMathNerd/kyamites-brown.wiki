@@ -45,3 +45,7 @@
 
 * Particle Argon tested for sending and receiving data via pinging the Argon over WiFi from a separate computer. Test was successful
 * MQTT functionality is now fully functional, capable of communicating with dashboard and dashboard is capable of decoding the protocol buffer encoded message from the Particle Argon 
+
+23/5/2021
+* Implemented interfacing between argon and CRICKIT using the seesaw i2c protocol
+* Pump and valve can be controlled by the argon
