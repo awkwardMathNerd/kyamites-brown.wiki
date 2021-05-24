@@ -55,6 +55,6 @@
 24/5/2021
 * Updated code to now feature a waiting feature after failing to connect
 * Device open and unconnected (blue Particle Argon LED)
-<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/completed_unconnected.png" alt="drawing" width="40%"/>
+<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/completed_unconnected.jpg" alt="drawing" width="40%"/>
 * Device open and connected to the WiFi (green Particle Argon LED)
-<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/completed_connected.png" alt="drawing" width="40%"/>
+<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/completed_connected.jpg" alt="drawing" width="40%"/>
