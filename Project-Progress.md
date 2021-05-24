@@ -50,3 +50,11 @@
 * Implemented interfacing between argon and CRICKIT using the seesaw I2C protocol
 * Pump and valve can be controlled by the argon
 * MQTT and WiFi combined into proper myoslib library files for further testing
+* Deployed device on lake, jump in methane levels above room standard - error seemed to occur after stirring the lake, may have been a WiFi deadspot that prevented upload of data
+
+24/5/2021
+* Updated code to now feature a waiting feature after failing to connect
+* Device open and unconnected (blue Particle Argon LED)
+<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/completed_unconnected.png" alt="drawing" width="40%"/>
+* Device open and connected to the WiFi (green Particle Argon LED)
+<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/completed_connected.png" alt="drawing" width="40%"/>
