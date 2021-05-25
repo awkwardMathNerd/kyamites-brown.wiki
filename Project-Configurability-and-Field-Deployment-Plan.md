@@ -12,4 +12,4 @@ Steps taken to ensure ability to reconfigure device:
 Steps taken to ensure device can be deployed by non-team members:
 * The battery can easily be attached/detached by opening the lid of the device, no other electrical work needs to be done.
 * A tie-down rope can be attached to the device relatively easily so that it can be anchored to the shore of the lake.
-* The device takes all measurements and performs other functions automatically and don't require any external interaction
+* The device takes all measurements and performs other functions automatically and doesn't require any external interaction
