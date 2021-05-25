@@ -6,5 +6,10 @@ Steps taken to ensure ability to reconfigure device:
   * Mounting of components is done using bolts, cable ties or double sided tape
 * Firmware 
   * Code is used in a modular structure for ease of finding and changing elements of firmware 
+  * All configurations are made using #define statements and are found in their respective myoslib/driver files.
 
 # Field Deployment Plan
+Steps taken to ensure device can be deployed by non-team members:
+* The battery can easily be attached/detached by opening the lid of the device, no other electrical work needs to be done.
+* A tie-down rope can be attached to the device relatively easily so that it can be anchored to the shore of the lake.
+* The device takes all measurements and performs other functions automatically and don't require any external interaction
