@@ -58,4 +58,11 @@
 <img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/completed_unconnected.jpg" alt="drawing" width="40%"/>
 
 * Device open and connected to the WiFi (green Particle Argon LED)
-<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/completed_connected.jpg" alt="drawing" width="40%"/>
+<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/completed_connected.jpg" alt="drawing" width="40%"/>  
+
+* Deployed device in UQ lake
+<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/deployed_at_night.jpg" alt="drawing" width="40%"/>
+
+25/5/2021
+* Device continued to get data
+<img src="https://github.com/awkwardMathNerd/kyamites-brown/raw/photos/deployed_during_day.jpg" alt="drawing" width="40%"/>
